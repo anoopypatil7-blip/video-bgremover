@@ -1,0 +1,15 @@
+{
+  "name": "ai-bg-remover-root",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev:frontend": "npm run dev --prefix remx-web",
+    "dev:backend": ".\\venv\\Scripts\\python app.py",
+    "dev": "concurrently \"npm run dev:frontend\" \"npm run dev:backend\"",
+    "build": "npm run build --prefix remx-web",
+    "install:all": "npm install concurrently -D && npm install --prefix remx-web"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
